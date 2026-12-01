@@ -4,107 +4,72 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Flipabulary — Học từ vựng tiếng Anh bằng flashcard</title>
+<meta name="description" content="Nhập một từ, AI tạo thẻ với nghĩa, phiên âm, ảnh và câu ví dụ. Lật thẻ, làm quiz, luyện nói với AI.">
+<meta name="theme-color" content="#95BE3C">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flipabulary — Học từ vựng tiếng Anh bằng flashcard">
+<meta property="og:description" content="Nhập một từ, AI tạo thẻ với nghĩa, phiên âm, ảnh và câu ví dụ. Lật thẻ, làm quiz, luyện nói với AI.">
+<meta property="og:image" content="https://namlxcntt.github.io/flipabulary/assets/logo.png">
+<meta property="og:locale" content="vi_VN">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top">
-      <img src="assets/logo.png" alt="">
-      <span>Flipabulary</span>
-    </a>
-    <nav class="main-nav">
-      <a href="#about">Giới thiệu</a>
-      <a href="#terms">Điều khoản</a>
-      <a href="privacy-vi.html">Quyền riêng tư</a>
-      <a class="lang-switch" href="en.html" style="margin-left:4px">English</a>
-    </nav>
-    <a href="#get-app" class="btn-install">Tải app</a>
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="" aria-hidden="true"><span>Flipabulary</span></a>
+    <nav class="main-nav"><a href="#about" class="on">Giới thiệu</a><a href="#terms">Điều khoản</a><a href="privacy-vi.html">Quyền riêng tư</a><a href="en.html" class="lang-switch">English</a></nav>
+    <a href="#get-app" class="btn btn-primary">Tải app</a>
   </div>
 </header>
 
 <section id="top" class="hero wrap">
   <div class="hero-copy">
     <span class="eyebrow">Flashcard tiếng Anh · AI</span>
-    <h1>Học từ vựng tiếng Anh bằng flashcard</h1>
-    <p>Nhập một từ, AI tạo thẻ với nghĩa, phiên âm và câu ví dụ. Lật thẻ, làm quiz và ôn lại theo từng ngày.</p>
-    <div id="get-app">
-      <a href="#" class="btn-store">
-        <svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor"><path d="M1 1.3v19.4c0 .3.3.5.6.3L12 11 1.6 1c-.3-.2-.6 0-.6.3Zm12.6 8.2L3.8.6 15.9 7.4l-2.3 2.1Zm0 3 2.3 2.1L3.8 21.4l9.8-8.9Zm3.6-4.4 2.2 1.3c.8.5.8 1.6 0 2.1l-2.2 1.3-2.5-2.3 2.5-2.4Z"></path></svg>
-        <span class="label"><span class="small">Tải trên</span><span class="big">Google Play</span></span>
-      </a>
+    <h1>Mỗi ngày một ít, nhớ từ lâu hơn</h1>
+    <p>Nhập một từ, AI tạo thẻ với nghĩa, phiên âm, ảnh và câu ví dụ. Lật thẻ, làm quiz, luyện nói với AI — app nhắc bạn ôn đúng lúc sắp quên.</p>
+    <div class="hero-cta" id="get-app">
+      <a href="#" class="btn btn-store"><svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor" aria-hidden="true"><path d="M1 1.3v19.4c0 .3.3.5.6.3L12 11 1.6 1c-.3-.2-.6 0-.6.3Zm12.6 8.2L3.8.6 15.9 7.4l-2.3 2.1Zm0 3 2.3 2.1L3.8 21.4l9.8-8.9Zm3.6-4.4 2.3 1.3c.7.4.7 1.4 0 1.8l-2.3 1.3-2.5-2.2 2.5-2.2Z"/></svg><span class="label"><span class="small">Tải trên</span><span class="big">Google Play</span></span></a>
+      <a href="#about" class="btn btn-secondary btn-tall">Xem tính năng</a>
     </div>
+    <ul class="hero-points"><li>Miễn phí để bắt đầu</li><li>Đăng nhập bằng Google</li><li>Học cả khi offline</li></ul>
   </div>
-  <div class="hero-shots">
-    <div class="mock-card side">
-      <img src="assets/logo.png" alt="">
-      <div class="mock-word">serendipity</div>
-      <div class="mock-sub">Tạo bằng AI</div>
+  <div class="hero-art" aria-hidden="true">
+    <img class="art q" src="assets/quiz-bulb.svg" alt="">
+    <img class="art s" src="assets/speak-bubbles.svg" alt="">
+    <div class="hero-card chip a"><i><svg width="14" height="14" viewBox="0 0 20 20"><path d="M5 10.5l3 3 7-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Đã lưu thẻ “breeze”</div>
+    <div class="hero-card main">
+      <div class="word">breeze</div>
+      <div class="ipa">/briːz/ <span class="tag">noun</span></div>
+      <span class="speak"><svg width="20" height="20" viewBox="0 0 256 256" fill="#fff"><path d="M155.51 24.81a8 8 0 0 0-8.42.88L77.25 80H32a16 16 0 0 0-16 16v64a16 16 0 0 0 16 16h45.25l69.84 54.31A8 8 0 0 0 160 224V32a8 8 0 0 0-4.49-7.19Z"/><path d="M192 96a8 8 0 0 1 8 8v48a8 8 0 0 1-16 0v-48a8 8 0 0 1 8-8Zm32-16a8 8 0 0 1 8 8v80a8 8 0 0 1-16 0V88a8 8 0 0 1 8-8Z"/></svg></span>
+      <div class="meaning"><span>Nghĩa tiếng Việt</span><b>làn gió nhẹ</b><span>a light, gentle wind</span></div>
     </div>
-    <div class="mock-card">
-      <img src="assets/logo.png" alt="">
-      <div class="mock-word">flashcard</div>
-      <div class="mock-sub">/flæʃˌkɑːrd/ · thẻ ghi nhớ</div>
-    </div>
-    <div class="mock-card side">
-      <img src="assets/logo.png" alt="">
-      <div class="mock-word">quiz</div>
-      <div class="mock-sub">6 dạng luyện tập</div>
-    </div>
+    <div class="hero-card chip b"><i class="star"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3l2 4.6 5 .5-3.8 3.3 1.1 4.9L10 13.8l-4.3 2.5 1.1-4.9L3 8.1l5-.5Z" fill="#fff"/></svg></i>Chuỗi 6 ngày học</div>
   </div>
 </section>
 
-<section id="about" class="wrap">
-  <div class="rule"></div>
-  <div class="section-intro">
-    <span class="eyebrow">Giới thiệu</span>
-    <h2>Một bộ thẻ từ vựng của riêng bạn, tạo trong vài giây</h2>
-    <p>Flipabulary giúp bạn lưu lại từ mới gặp trong ngày và ôn chúng đều đặn. Bạn chỉ cần nhập từ, phần còn lại AI lo.</p>
-  </div>
+<section id="about" class="section wrap">
+  <div class="section-intro"><span class="eyebrow">Giới thiệu</span><h2>Một bộ thẻ của riêng bạn, tạo trong vài giây</h2><p>Lưu lại từ mới gặp trong ngày, ôn đều đặn và dùng chúng khi nói. Bạn chỉ cần nhập từ, phần còn lại AI lo.</p></div>
   <div class="feature-grid">
-    <div class="feature-card">
-      <span class="num">01</span>
-      <h3>Tạo thẻ bằng AI</h3>
-      <p>Nhập một từ tiếng Anh. AI điền nghĩa tiếng Việt, phiên âm, từ loại và câu ví dụ. Bạn sửa lại nếu muốn.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">02</span>
-      <h3>Lật thẻ để học</h3>
-      <p>Mặt trước là từ, mặt sau là nghĩa và câu ví dụ. Chạm để lật, vuốt để sang thẻ tiếp theo.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">03</span>
-      <h3>6 dạng quiz</h3>
-      <p>Chọn nghĩa, chọn từ, điền từ, nghe và chọn, ghép cặp, viết lại từ. Luyện theo cách bạn nhớ tốt nhất.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">04</span>
-      <h3>Ôn tập theo ngày</h3>
-      <p>Từ được nhóm theo ngày bạn thêm vào, để ôn lại đúng những gì đã học hôm qua, tuần trước.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">05</span>
-      <h3>Chuỗi ngày học</h3>
-      <p>Theo dõi số ngày học liên tiếp và số từ đã thuộc, để giữ thói quen học mỗi ngày.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">06</span>
-      <h3>Đăng nhập bằng Google</h3>
-      <p>Một chạm để bắt đầu. Thẻ của bạn được lưu theo tài khoản và đồng bộ khi đổi máy.</p>
-    </div>
+    <div class="feature-card"><img src="assets/book-ai.svg" alt="" aria-hidden="true"><h3>Tạo thẻ bằng AI</h3><p>Nhập một từ tiếng Anh: AI điền nghĩa, phiên âm, ảnh minh hoạ và câu ví dụ. Bạn chọn và sửa lại nếu muốn.</p></div>
+    <div class="feature-card"><img src="assets/study-cards.svg" alt="" aria-hidden="true"><h3>Lật thẻ, ôn đúng lúc</h3><p>Tự đánh giá Quên · Hơi nhớ · Dễ, app tính ngày ôn tiếp theo và nhắc bạn mỗi ngày.</p></div>
+    <div class="feature-card"><img src="assets/quiz-bulb.svg" alt="" aria-hidden="true"><h3>6 dạng quiz</h3><p>Chọn nghĩa, nhìn ảnh đoán từ, nghe và chọn, điền từ vào câu, gõ chính tả, tự đánh giá.</p></div>
+    <div class="feature-card"><img src="assets/speak-bubbles.svg" alt="" aria-hidden="true"><span class="tag">Mới</span><h3>Luyện nói với AI</h3><p>Nhập vai trong tình huống thật — gọi món, check-in khách sạn, phỏng vấn — được sửa lỗi sau từng câu.</p></div>
+    <div class="feature-card"><img src="assets/games-cards.svg" alt="" aria-hidden="true"><h3>Trò chơi ôn tập</h3><p>Ghép cặp tốc độ và nghe chép giúp ôn nhanh mà không chán.</p></div>
+    <div class="feature-card"><img src="assets/stats-chart.svg" alt="" aria-hidden="true"><h3>Gia sư AI &amp; thống kê</h3><p>Hỏi gia sư bất cứ điều gì về tiếng Anh; xem tiến độ từ vựng và luyện nói theo tuần.</p></div>
   </div>
 </section>
 
-<section id="terms" class="wrap">
-  <div class="rule"></div>
-  <div class="terms-layout">
-    <aside class="terms-sidebar">
+<section id="terms" class="section wrap">
+  <div class="legal-layout">
+    <aside class="legal-sidebar">
       <span class="eyebrow">Pháp lý</span>
       <h2>Điều khoản sử dụng</h2>
-      <span class="terms-effective">Hiệu lực từ 04/11/2026</span>
-      <nav class="terms-toc">
-        <a href="#tk-1">1. Tài khoản</a>
+      <span class="legal-effective">Hiệu lực từ 04/11/2026</span>
+      <nav class="legal-toc">
+        <a href="#tk-1" class="on">1. Tài khoản</a>
         <a href="#tk-2">2. Dữ liệu chúng tôi thu thập</a>
         <a href="#tk-3">3. Nội dung do AI tạo</a>
         <a href="#tk-4">4. Nội dung của bạn</a>
@@ -115,53 +80,53 @@
         <a href="#tk-9">9. Thay đổi điều khoản</a>
       </nav>
     </aside>
-    <div class="terms-content">
-      <p class="terms-intro">Điều khoản này áp dụng cho ứng dụng <strong>Flipabulary</strong> do nhà phát triển <strong>VnProgramming</strong> phát hành trên Google Play. Khi tải, đăng nhập hoặc sử dụng ứng dụng Flipabulary, bạn đồng ý với các điều khoản dưới đây. Nếu không đồng ý, vui lòng ngừng sử dụng ứng dụng.</p>
+    <div class="legal-content">
+      <p class="legal-intro">Điều khoản này áp dụng cho ứng dụng <strong>Flipabulary</strong> do nhà phát triển <strong>VnProgramming</strong> phát hành trên Google Play. Khi tải, đăng nhập hoặc sử dụng ứng dụng Flipabulary, bạn đồng ý với các điều khoản dưới đây. Nếu không đồng ý, vui lòng ngừng sử dụng ứng dụng.</p>
 
-      <div id="tk-1" class="terms-item">
+      <div id="tk-1" class="legal-item">
         <h3><span class="n">1</span><span>Tài khoản</span></h3>
         <p>Flipabulary sử dụng đăng nhập bằng Google. Bạn chịu trách nhiệm bảo mật tài khoản Google của mình và mọi hoạt động diễn ra dưới tài khoản đó.</p>
         <p>Bạn cần từ 13 tuổi trở lên để sử dụng ứng dụng. Ứng dụng không dành cho trẻ em dưới 13 tuổi.</p>
       </div>
 
-      <div id="tk-2" class="terms-item">
+      <div id="tk-2" class="legal-item">
         <h3><span class="n">2</span><span>Dữ liệu chúng tôi thu thập</span></h3>
         <p>Khi đăng nhập, chúng tôi nhận tên, địa chỉ email và ảnh đại diện từ Google. Chúng tôi lưu các thẻ từ vựng, tin nhắn gửi gia sư AI, kết quả học, trạng thái gói Pro, báo cáo sự cố và mã cài đặt ứng dụng để cung cấp dịch vụ. Chi tiết về dữ liệu thu thập, bên nhận dữ liệu, thời gian lưu và cách xoá có trong <a href="privacy-vi.html">Chính sách quyền riêng tư</a>.</p>
         <p>Chúng tôi không bán dữ liệu cá nhân của bạn cho bên thứ ba.</p>
       </div>
 
-      <div id="tk-3" class="terms-item">
+      <div id="tk-3" class="legal-item">
         <h3><span class="n">3</span><span>Nội dung do AI tạo</span></h3>
         <p>Nghĩa, phiên âm và câu ví dụ được tạo tự động bằng AI và có thể chưa chính xác. Bạn nên kiểm tra lại trước khi dùng cho mục đích học thuật hay công việc.</p>
       </div>
 
-      <div id="tk-4" class="terms-item">
+      <div id="tk-4" class="legal-item">
         <h3><span class="n">4</span><span>Nội dung của bạn</span></h3>
         <p>Các từ và chỉnh sửa bạn nhập vào thuộc về bạn. Bạn cho phép Flipabulary lưu trữ và xử lý nội dung này để cung cấp dịch vụ.</p>
         <p>Không nhập nội dung vi phạm pháp luật, xúc phạm người khác hoặc vi phạm quyền sở hữu trí tuệ.</p>
       </div>
 
-      <div id="tk-5" class="terms-item">
+      <div id="tk-5" class="legal-item">
         <h3><span class="n">5</span><span>Sử dụng hợp lệ</span></h3>
         <p>Không sao chép, dịch ngược, can thiệp vào hệ thống hoặc dùng công cụ tự động để khai thác tính năng tạo thẻ. Chúng tôi có thể giới hạn hoặc khóa tài khoản vi phạm.</p>
       </div>
 
-      <div id="tk-6" class="terms-item">
+      <div id="tk-6" class="legal-item">
         <h3><span class="n">6</span><span>Thông báo</span></h3>
         <p>Ứng dụng có thể gửi thông báo nhắc ôn tập. Bạn có thể tắt hoặc đổi giờ nhắc trong phần Cài đặt bất cứ lúc nào.</p>
       </div>
 
-      <div id="tk-7" class="terms-item">
+      <div id="tk-7" class="legal-item">
         <h3><span class="n">7</span><span>Xóa tài khoản</span></h3>
         <p>Bạn có thể xóa tài khoản trong phần Hồ sơ. Toàn bộ thẻ và lịch sử học sẽ bị xóa vĩnh viễn và không thể khôi phục.</p>
       </div>
 
-      <div id="tk-8" class="terms-item">
+      <div id="tk-8" class="legal-item">
         <h3><span class="n">8</span><span>Giới hạn trách nhiệm</span></h3>
         <p>Ứng dụng được cung cấp theo hiện trạng. Chúng tôi không chịu trách nhiệm cho các thiệt hại gián tiếp phát sinh từ việc sử dụng hoặc không thể sử dụng ứng dụng.</p>
       </div>
 
-      <div id="tk-9" class="terms-item">
+      <div id="tk-9" class="legal-item">
         <h3><span class="n">9</span><span>Thay đổi điều khoản</span></h3>
         <p>Chúng tôi có thể cập nhật điều khoản này. Thay đổi quan trọng sẽ được thông báo trong ứng dụng. Việc tiếp tục sử dụng sau khi cập nhật đồng nghĩa với việc bạn chấp nhận điều khoản mới.</p>
         <p>Mọi câu hỏi, vui lòng liên hệ: <a href="mailto:namlxcntt@gmail.com">namlxcntt@gmail.com</a>.</p>
@@ -170,31 +135,29 @@
   </div>
 </section>
 
-<section id="privacy" class="wrap">
-  <div class="rule"></div>
-  <div class="terms-layout">
-    <aside class="terms-sidebar">
+<section id="privacy" class="section wrap">
+  <div class="legal-layout">
+    <aside class="legal-sidebar">
       <span class="eyebrow">Pháp lý</span>
       <h2>Chính sách quyền riêng tư</h2>
-      <span class="terms-effective">Hiệu lực từ 04/11/2026</span>
+      <span class="legal-effective">Hiệu lực từ 04/11/2026</span>
     </aside>
-    <div class="terms-content">
-      <p class="terms-intro">Ứng dụng <strong>Flipabulary</strong> do nhà phát triển <strong>VnProgramming</strong> phát triển và phát hành trên Google Play. Chính sách quyền riêng tư nêu rõ ứng dụng thu thập dữ liệu gì, để làm gì, chia sẻ với ai, lưu bao lâu và cách xoá.</p>
-      <p><a class="btn-install" href="privacy-vi.html">Đọc toàn văn Chính sách quyền riêng tư</a></p>
+    <div class="legal-content">
+      <p class="legal-intro">Ứng dụng <strong>Flipabulary</strong> do nhà phát triển <strong>VnProgramming</strong> phát triển và phát hành trên Google Play. Chính sách quyền riêng tư nêu rõ ứng dụng thu thập dữ liệu gì, để làm gì, chia sẻ với ai, lưu bao lâu và cách xoá.</p>
+      <p><a class="btn btn-secondary" href="privacy-vi.html">Đọc toàn văn Chính sách quyền riêng tư</a></p>
       <p>Liên hệ: <a href="mailto:namlxcntt@gmail.com">namlxcntt@gmail.com</a> · <a href="xoa-tai-khoan.html">Xoá tài khoản</a></p>
     </div>
   </div>
 </section>
 
+<section class="wrap" aria-label="Tải ứng dụng">
+  <div class="cta-band"><h2>Bắt đầu bộ thẻ đầu tiên của bạn hôm nay</h2><img src="assets/trophy-stars.svg" alt="" aria-hidden="true"><a href="#" class="btn btn-primary btn-cta">Tải trên Google Play</a></div>
+</section>
+
 <footer class="site-footer">
   <div class="wrap">
     <span>© 2026 VnProgramming · Flipabulary</span>
-    <div class="footer-links">
-      <a href="#about">Giới thiệu</a>
-      <a href="#terms">Điều khoản</a>
-      <a href="privacy-vi.html">Quyền riêng tư</a>
-      <a href="xoa-tai-khoan.html">Xoá tài khoản</a>
-    </div>
+    <div class="footer-links"><a href="#about">Giới thiệu</a><a href="#terms">Điều khoản</a><a href="privacy-vi.html">Quyền riêng tư</a><a href="xoa-tai-khoan.html">Xoá tài khoản</a></div>
   </div>
 </footer>
 

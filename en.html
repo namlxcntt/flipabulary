@@ -4,107 +4,72 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Flipabulary — Learn English vocabulary with flashcards</title>
+<meta name="description" content="Type a word and AI builds a flashcard with meaning, pronunciation, a picture and examples. Flip cards, take quizzes, practise speaking with AI.">
+<meta name="theme-color" content="#95BE3C">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flipabulary — Learn English vocabulary with flashcards">
+<meta property="og:description" content="Type a word and AI builds a flashcard with meaning, pronunciation, a picture and examples. Flip cards, take quizzes, practise speaking with AI.">
+<meta property="og:image" content="https://namlxcntt.github.io/flipabulary/assets/logo.png">
+<meta property="og:locale" content="en_US">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top">
-      <img src="assets/logo.png" alt="">
-      <span>Flipabulary</span>
-    </a>
-    <nav class="main-nav">
-      <a href="#about">About</a>
-      <a href="#terms">Terms</a>
-      <a href="privacy.html">Privacy</a>
-      <a class="lang-switch" href="index.html" style="margin-left:4px">Tiếng Việt</a>
-    </nav>
-    <a href="#get-app" class="btn-install">Get the app</a>
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="" aria-hidden="true"><span>Flipabulary</span></a>
+    <nav class="main-nav"><a href="#about" class="on">About</a><a href="#terms">Terms</a><a href="privacy.html">Privacy</a><a href="index.html" class="lang-switch">Tiếng Việt</a></nav>
+    <a href="#get-app" class="btn btn-primary">Get the app</a>
   </div>
 </header>
 
 <section id="top" class="hero wrap">
   <div class="hero-copy">
     <span class="eyebrow">English flashcards · AI</span>
-    <h1>Learn English vocabulary with flashcards</h1>
-    <p>Type a word, AI builds a card with its meaning, pronunciation, and an example sentence. Flip cards, take quizzes, and review day by day.</p>
-    <div id="get-app">
-      <a href="#" class="btn-store">
-        <svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor"><path d="M1 1.3v19.4c0 .3.3.5.6.3L12 11 1.6 1c-.3-.2-.6 0-.6.3Zm12.6 8.2L3.8.6 15.9 7.4l-2.3 2.1Zm0 3 2.3 2.1L3.8 21.4l9.8-8.9Zm3.6-4.4 2.2 1.3c.8.5.8 1.6 0 2.1l-2.2 1.3-2.5-2.3 2.5-2.4Z"></path></svg>
-        <span class="label"><span class="small">Get it on</span><span class="big">Google Play</span></span>
-      </a>
+    <h1>A little every day, words that stick</h1>
+    <p>Type a word and AI builds a card with its meaning, pronunciation, a picture and example sentences. Flip cards, take quizzes, practise speaking with AI — the app reminds you to review right before you forget.</p>
+    <div class="hero-cta" id="get-app">
+      <a href="#" class="btn btn-store"><svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor" aria-hidden="true"><path d="M1 1.3v19.4c0 .3.3.5.6.3L12 11 1.6 1c-.3-.2-.6 0-.6.3Zm12.6 8.2L3.8.6 15.9 7.4l-2.3 2.1Zm0 3 2.3 2.1L3.8 21.4l9.8-8.9Zm3.6-4.4 2.3 1.3c.7.4.7 1.4 0 1.8l-2.3 1.3-2.5-2.2 2.5-2.2Z"/></svg><span class="label"><span class="small">Get it on</span><span class="big">Google Play</span></span></a>
+      <a href="#about" class="btn btn-secondary btn-tall">See features</a>
     </div>
+    <ul class="hero-points"><li>Free to start</li><li>Sign in with Google</li><li>Works offline</li></ul>
   </div>
-  <div class="hero-shots">
-    <div class="mock-card side">
-      <img src="assets/logo.png" alt="">
-      <div class="mock-word">serendipity</div>
-      <div class="mock-sub">AI generated</div>
+  <div class="hero-art" aria-hidden="true">
+    <img class="art q" src="assets/quiz-bulb.svg" alt="">
+    <img class="art s" src="assets/speak-bubbles.svg" alt="">
+    <div class="hero-card chip a"><i><svg width="14" height="14" viewBox="0 0 20 20"><path d="M5 10.5l3 3 7-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Saved “breeze”</div>
+    <div class="hero-card main">
+      <div class="word">breeze</div>
+      <div class="ipa">/briːz/ <span class="tag">noun</span></div>
+      <span class="speak"><svg width="20" height="20" viewBox="0 0 256 256" fill="#fff"><path d="M155.51 24.81a8 8 0 0 0-8.42.88L77.25 80H32a16 16 0 0 0-16 16v64a16 16 0 0 0 16 16h45.25l69.84 54.31A8 8 0 0 0 160 224V32a8 8 0 0 0-4.49-7.19Z"/><path d="M192 96a8 8 0 0 1 8 8v48a8 8 0 0 1-16 0v-48a8 8 0 0 1 8-8Zm32-16a8 8 0 0 1 8 8v80a8 8 0 0 1-16 0V88a8 8 0 0 1 8-8Z"/></svg></span>
+      <div class="meaning"><span>Vietnamese meaning</span><b>làn gió nhẹ</b><span>a light, gentle wind</span></div>
     </div>
-    <div class="mock-card">
-      <img src="assets/logo.png" alt="">
-      <div class="mock-word">flashcard</div>
-      <div class="mock-sub">/flæʃˌkɑːrd/ · memory card</div>
-    </div>
-    <div class="mock-card side">
-      <img src="assets/logo.png" alt="">
-      <div class="mock-word">quiz</div>
-      <div class="mock-sub">6 practice modes</div>
-    </div>
+    <div class="hero-card chip b"><i class="star"><svg width="14" height="14" viewBox="0 0 20 20"><path d="M10 3l2 4.6 5 .5-3.8 3.3 1.1 4.9L10 13.8l-4.3 2.5 1.1-4.9L3 8.1l5-.5Z" fill="#fff"/></svg></i>6-day streak</div>
   </div>
 </section>
 
-<section id="about" class="wrap">
-  <div class="rule"></div>
-  <div class="section-intro">
-    <span class="eyebrow">About</span>
-    <h2>Your own vocabulary deck, built in seconds</h2>
-    <p>Flipabulary helps you save new words you encounter day to day and review them regularly. Just type a word — AI handles the rest.</p>
-  </div>
+<section id="about" class="section wrap">
+  <div class="section-intro"><span class="eyebrow">About</span><h2>Your own deck of cards, built in seconds</h2><p>Save the new words you meet each day, review them regularly and use them when you speak. Just type a word — AI does the rest.</p></div>
   <div class="feature-grid">
-    <div class="feature-card">
-      <span class="num">01</span>
-      <h3>AI-generated flashcards</h3>
-      <p>Type an English word. AI fills in the meaning, pronunciation, part of speech, and an example sentence. You can edit it afterward.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">02</span>
-      <h3>Flip to learn</h3>
-      <p>The front shows the word, the back shows the meaning and example. Tap to flip, swipe to move to the next card.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">03</span>
-      <h3>6 quiz modes</h3>
-      <p>Choose the meaning, choose the word, fill in the blank, listen and choose, match pairs, or type the word. Practice the way you remember best.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">04</span>
-      <h3>Day-by-day review</h3>
-      <p>Words are grouped by the day you added them, so you can review exactly what you learned yesterday or last week.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">05</span>
-      <h3>Learning streaks</h3>
-      <p>Track your consecutive learning days and the words you've mastered, to keep a daily learning habit.</p>
-    </div>
-    <div class="feature-card">
-      <span class="num">06</span>
-      <h3>Sign in with Google</h3>
-      <p>One tap to get started. Your cards are saved to your account and sync when you switch devices.</p>
-    </div>
+    <div class="feature-card"><img src="assets/book-ai.svg" alt="" aria-hidden="true"><h3>AI-made flashcards</h3><p>Type an English word: AI fills in the meaning, pronunciation, a picture and example sentences. Pick and edit them as you like.</p></div>
+    <div class="feature-card"><img src="assets/study-cards.svg" alt="" aria-hidden="true"><h3>Flip cards, review on time</h3><p>Rate each card Forgot · Almost · Easy; the app schedules your next review and reminds you every day.</p></div>
+    <div class="feature-card"><img src="assets/quiz-bulb.svg" alt="" aria-hidden="true"><h3>6 quiz modes</h3><p>Pick the meaning, guess the word from a picture, listen and choose, fill in the blank, spell it, or rate yourself.</p></div>
+    <div class="feature-card"><img src="assets/speak-bubbles.svg" alt="" aria-hidden="true"><span class="tag">New</span><h3>Speak with AI</h3><p>Role-play real situations — ordering food, checking in at a hotel, a job interview — with corrections after every sentence.</p></div>
+    <div class="feature-card"><img src="assets/games-cards.svg" alt="" aria-hidden="true"><h3>Review games</h3><p>Speed matching and dictation make quick reviews fun.</p></div>
+    <div class="feature-card"><img src="assets/stats-chart.svg" alt="" aria-hidden="true"><h3>AI tutor &amp; stats</h3><p>Ask the tutor anything about English; track your vocabulary and speaking progress week by week.</p></div>
   </div>
 </section>
 
-<section id="terms" class="wrap">
-  <div class="rule"></div>
-  <div class="terms-layout">
-    <aside class="terms-sidebar">
+<section id="terms" class="section wrap">
+  <div class="legal-layout">
+    <aside class="legal-sidebar">
       <span class="eyebrow">Legal</span>
       <h2>Terms of Service</h2>
-      <span class="terms-effective">Effective November 4, 2026</span>
-      <nav class="terms-toc">
-        <a href="#tk-1">1. Account</a>
+      <span class="legal-effective">Effective November 4, 2026</span>
+      <nav class="legal-toc">
+        <a href="#tk-1" class="on">1. Account</a>
         <a href="#tk-2">2. Data we collect</a>
         <a href="#tk-3">3. AI-generated content</a>
         <a href="#tk-4">4. Your content</a>
@@ -115,53 +80,53 @@
         <a href="#tk-9">9. Changes to these terms</a>
       </nav>
     </aside>
-    <div class="terms-content">
-      <p class="terms-intro">These Terms of Use apply to the <strong>Flipabulary</strong> app, developed and published on Google Play by <strong>VnProgramming</strong>. By downloading, signing in to, or using the Flipabulary app, you agree to the terms below. If you do not agree, please discontinue use of the app.</p>
+    <div class="legal-content">
+      <p class="legal-intro">These Terms of Use apply to the <strong>Flipabulary</strong> app, developed and published on Google Play by <strong>VnProgramming</strong>. By downloading, signing in to, or using the Flipabulary app, you agree to the terms below. If you do not agree, please discontinue use of the app.</p>
 
-      <div id="tk-1" class="terms-item">
+      <div id="tk-1" class="legal-item">
         <h3><span class="n">1</span><span>Account</span></h3>
         <p>Flipabulary uses Google sign-in. You are responsible for keeping your Google account secure and for all activity under that account.</p>
         <p>You must be at least 13 years old to use the app. The app is not directed to children under 13.</p>
       </div>
 
-      <div id="tk-2" class="terms-item">
+      <div id="tk-2" class="legal-item">
         <h3><span class="n">2</span><span>Data we collect</span></h3>
         <p>When you sign in, we receive your name, email address, and profile photo from Google. We store your flashcards, AI tutor messages, study results, Pro plan status, crash reports and an app installation ID to provide the service. What we collect, who receives it, how long it is kept and how to delete it is described in our <a href="privacy.html">Privacy Policy</a>.</p>
         <p>We do not sell your personal data to third parties.</p>
       </div>
 
-      <div id="tk-3" class="terms-item">
+      <div id="tk-3" class="legal-item">
         <h3><span class="n">3</span><span>AI-generated content</span></h3>
         <p>Meanings, pronunciations, and example sentences are generated automatically by AI and may not always be accurate. Please verify before relying on them for academic or professional purposes.</p>
       </div>
 
-      <div id="tk-4" class="terms-item">
+      <div id="tk-4" class="legal-item">
         <h3><span class="n">4</span><span>Your content</span></h3>
         <p>The words and edits you enter belong to you. You grant Flipabulary permission to store and process this content in order to provide the service.</p>
         <p>Do not enter content that violates the law, offends others, or infringes intellectual property rights.</p>
       </div>
 
-      <div id="tk-5" class="terms-item">
+      <div id="tk-5" class="legal-item">
         <h3><span class="n">5</span><span>Acceptable use</span></h3>
         <p>Do not copy, reverse-engineer, interfere with our systems, or use automated tools to exploit the flashcard-generation feature. We may restrict or suspend accounts that violate this.</p>
       </div>
 
-      <div id="tk-6" class="terms-item">
+      <div id="tk-6" class="legal-item">
         <h3><span class="n">6</span><span>Notifications</span></h3>
         <p>The app may send reminder notifications. You can turn these off or change the reminder time in Settings at any time.</p>
       </div>
 
-      <div id="tk-7" class="terms-item">
+      <div id="tk-7" class="legal-item">
         <h3><span class="n">7</span><span>Account deletion</span></h3>
         <p>You can delete your account from the Profile section. All cards and study history will be permanently deleted and cannot be recovered.</p>
       </div>
 
-      <div id="tk-8" class="terms-item">
+      <div id="tk-8" class="legal-item">
         <h3><span class="n">8</span><span>Limitation of liability</span></h3>
         <p>The app is provided as-is. We are not liable for any indirect damages arising from your use of, or inability to use, the app.</p>
       </div>
 
-      <div id="tk-9" class="terms-item">
+      <div id="tk-9" class="legal-item">
         <h3><span class="n">9</span><span>Changes to these terms</span></h3>
         <p>We may update these terms from time to time. Material changes will be announced in the app. Continued use after an update means you accept the new terms.</p>
         <p>For any questions, please contact: <a href="mailto:namlxcntt@gmail.com">namlxcntt@gmail.com</a>.</p>
@@ -170,31 +135,29 @@
   </div>
 </section>
 
-<section id="privacy" class="wrap">
-  <div class="rule"></div>
-  <div class="terms-layout">
-    <aside class="terms-sidebar">
+<section id="privacy" class="section wrap">
+  <div class="legal-layout">
+    <aside class="legal-sidebar">
       <span class="eyebrow">Legal</span>
       <h2>Privacy Policy</h2>
-      <span class="terms-effective">Effective November 4, 2026</span>
+      <span class="legal-effective">Effective November 4, 2026</span>
     </aside>
-    <div class="terms-content">
-      <p class="terms-intro">The <strong>Flipabulary</strong> app is developed and published on Google Play by <strong>VnProgramming</strong>. Our Privacy Policy explains what data the app collects, why, who it is shared with, how long it is kept and how to delete it.</p>
-      <p><a class="btn-install" href="privacy.html">Read the full Privacy Policy</a></p>
+    <div class="legal-content">
+      <p class="legal-intro">The <strong>Flipabulary</strong> app is developed and published on Google Play by <strong>VnProgramming</strong>. Our Privacy Policy explains what data the app collects, why, who it is shared with, how long it is kept and how to delete it.</p>
+      <p><a class="btn btn-secondary" href="privacy.html">Read the full Privacy Policy</a></p>
       <p>Contact: <a href="mailto:namlxcntt@gmail.com">namlxcntt@gmail.com</a> · <a href="xoa-tai-khoan.html#english">Delete your account</a></p>
     </div>
   </div>
 </section>
 
+<section class="wrap" aria-label="Get the app">
+  <div class="cta-band"><h2>Start your first deck today</h2><img src="assets/trophy-stars.svg" alt="" aria-hidden="true"><a href="#" class="btn btn-primary btn-cta">Get it on Google Play</a></div>
+</section>
+
 <footer class="site-footer">
   <div class="wrap">
     <span>© 2026 VnProgramming · Flipabulary</span>
-    <div class="footer-links">
-      <a href="#about">About</a>
-      <a href="#terms">Terms</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="xoa-tai-khoan.html#english">Delete account</a>
-    </div>
+    <div class="footer-links"><a href="#about">About</a><a href="#terms">Terms</a><a href="privacy.html">Privacy</a><a href="xoa-tai-khoan.html#english">Delete account</a></div>
   </div>
 </footer>
 
